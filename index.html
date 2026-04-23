@@ -1,0 +1,10 @@
+<h1>Gestor de tareas</h1>
+
+<a href="/add">Nueva tarea</a>
+
+{% for t in tasks %}
+<div style="border:1px solid black; margin:10px;">
+    <b>{{ t.title }}</b><br>
+    {{ t.description }}
+</div>
+{% endfor %}
